@@ -6,6 +6,14 @@
 
 > **Our commitment is simple: the best breadth and depth of data in the industry, at the best value.** We spend hundreds of engineering hours so that you have the best data in the industry, and we are your partner in this journey. Support: info@finzdata.com
 
+## NautilusTrader Integration
+
+FinzData supports integration with NautilusTrader, an independent open-source algorithmic trading platform.
+
+NautilusTrader is developed by Nautech Systems Pty Ltd. FinzData is an independent platform and is not affiliated with, endorsed by, or officially supported by Nautech Systems Pty Ltd.
+
+All trademarks belong to their respective owners.
+
 ## Why
 
 People trade to make money, and a backtest decides where that money goes. Most backtests lie: they test on today's survivors, use numbers that were revised later, and report the one lucky setting out of hundreds tried. Alpha Factory checks every idea for those failures before you trust it, and NautilusTrader lets you re-run the same idea event by event, with real order handling, before it ever touches capital.
@@ -75,14 +83,6 @@ FinzData covers 16,000+ US stocks since January 2000, delisted included, 5,100+ 
 - Research Master $299, Security Master $149, Corporate Actions $149, Buyback Data $79.
 
 All products: https://finzdata.com/shop?ref=github-nautilus-alpha-factory · NautilusTrader data loader: https://github.com/FinzData-com/nautilus-finzdata
-
-## NautilusTrader Integration
-
-FinzData supports integration with NautilusTrader, an independent open-source algorithmic trading platform.
-
-NautilusTrader is developed by Nautech Systems Pty Ltd. FinzData is an independent platform and is not affiliated with, endorsed by, or officially supported by Nautech Systems Pty Ltd.
-
-All trademarks belong to their respective owners.
 
 ## License and support
 
