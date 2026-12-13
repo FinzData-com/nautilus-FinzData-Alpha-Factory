@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nautilus-finzdata-alpha-factory"
+version = "0.1.0"
+description = "nautilus-FinzData Alpha Factory: Alpha Factory by FinzData inside NautilusTrader. Pull Hub strategies, run them on Alpha Factory's servers with 7 automatic checks, and re-run them event-driven in NautilusTrader on point-in-time FinzData bars."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "FinzData", email = "info@finzdata.com" }]
+requires-python = ">=3.10"
+dependencies = ["nautilus-finzdata>=0.1.6", "pandas>=2.0", "certifi"]
+keywords = ["nautilus_trader", "nautilustrader", "alpha factory", "finzdata", "backtesting", "overfitting", "deflated sharpe", "momentum", "market-data", "point-in-time", "survivorship-bias"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Topic :: Office/Business :: Financial :: Investment",
+]
+
+[project.urls]
+Homepage = "https://finzdata.com/alpha-factory"
+"NautilusTrader guide" = "https://finzdata.com/nautilus"
+"Products and pricing" = "https://finzdata.com/shop?ref=github-nautilus-alpha-factory"
+Source = "https://github.com/FinzData-com/nautilus-FinzData-Alpha-Factory"
+
+[tool.setuptools]
+packages = ["nautilus_alpha_factory"]
